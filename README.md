@@ -263,3 +263,9 @@ Built with [jsPDF](https://github.com/parallax/jsPDF) for PDF generation.
 ## License
 
 GPL-3.0 — See [LICENSE](LICENSE) for details.
+
+---
+
+## Support
+
+If these tools saved you some work, you can leave me a tip on [Ko-fi](https://ko-fi.com/jordankrueger).
